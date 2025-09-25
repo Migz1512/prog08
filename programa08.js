@@ -13,6 +13,6 @@ function principal(){
 
     resposta.innerHTML = ``
     resposta.innerHTML += `O valor da tensão no Arduíno é ${resArduino.toFixed(2)} <br>`
-    resposta.innerHTml += `Para uma temperatura de ${tempSensor} °C`
+    resposta.innerHTML += `Para uma temperatura de ${tempSensor}°C`
 
 }
